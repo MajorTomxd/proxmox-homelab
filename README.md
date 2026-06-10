@@ -26,7 +26,7 @@ Building this wasn't entirely smooth sailing, and I ran into a few roadblocks th
 
 ## Lab Update Log
 
-Use this section to document updates, configuration changes, or newly deployed services.
+Using this section to document updates, configuration changes, or newly deployed services.
 
 
 ---
