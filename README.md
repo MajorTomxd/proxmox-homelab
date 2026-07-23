@@ -28,6 +28,7 @@ Building this wasn't entirely smooth sailing, and I ran into a few roadblocks th
 
 Using this section to document updates, configuration changes, or newly deployed services.
 
+Project has been temporarily paused for other projects
 
 ---
 
