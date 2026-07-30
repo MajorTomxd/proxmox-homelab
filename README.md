@@ -28,11 +28,13 @@ Building this wasn't entirely smooth sailing, and I ran into a few roadblocks th
 
 Using this section to document updates, configuration changes, or newly deployed services.
 
-Project has been temporarily paused for other projects
+Project has been temporarily paused for other projects.
+
+As of 30th of July the server has been completely reused as a decated minecraft server.
+Using a PF sense virtualised router I am able to portforward allowing users from anywhere to connect. Server is hosted on a light weight Debian Linux server with small plugins keeping the server fast and easy running. 
+
+Also hosting a Discord bot off the server to provide users with key information on server updates and key information like server status, players and latency. 
+
 
 ---
 
-## Future Roadmap
-
-* Deploy a dedicated Network Attached Storage node using Samba/TrueNAS core.
-* Set up a central Linux logging server to pull in system logs from all my containers. With this I can learn essential commands like grep, systemctl, and tail.
